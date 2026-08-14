@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Performance Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <div>
+                <h2>EduTrack</h2>
+                <span>Student Portal</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="nav-link active">
+                <span>🏠</span> Dashboard
+            </a>
+
+            <a href="#performance" class="nav-link">
+                <span>📊</span> Performance
+            </a>
+
+            <a href="#attendance" class="nav-link">
+                <span>📅</span> Attendance
+            </a>
+
+            <a href="#schedule" class="nav-link">
+                <span>🕐</span> Schedule
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Academic Year</p>
+            <strong>2026 - 2027</strong>
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <p class="welcome-small">Welcome back 👋</p>
+                <h1>Student Dashboard</h1>
+            </div>
+
+            <div class="student-mini-profile">
+                <div class="avatar">VH</div>
+                <div>
+                    <strong>V. Harini</strong>
+                    <span>Computer Science</span>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <div class="profile-avatar">VH</div>
+
+                <div class="profile-info">
+                    <h2>V. Harini</h2>
+                    <p>Computer Science and Engineering</p>
+
+                    <div class="student-details">
+                        <span>🎓 Student ID: 24CSC104</span>
+                        <span>📚 Semester: IV</span>
+                        <span>🏫 Section: A</span>
+                    </div>
+                </div>
+
+                <div class="profile-status">
+                    <span class="status-dot"></span>
+                    Active Student
+                </div>
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">📈</div>
+                    <div>
+                        <p>Current CGPA</p>
+                        <h2>8.72</h2>
+                        <span class="positive">↑ 0.24 from last semester</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">📅</div>
+                    <div>
+                        <p>Attendance</p>
+                        <h2>87%</h2>
+                        <span class="positive">Good attendance</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">📚</div>
+                    <div>
+                        <p>Credits Completed</p>
+                        <h2>78</h2>
+                        <span>Out of 160 credits</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">🏆</div>
+                    <div>
+                        <p>Class Rank</p>
+                        <h2>#12</h2>
+                        <span class="positive">Top 15% of class</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Main Grid -->
+            <div class="content-grid">
+
+                <!-- Performance -->
+                <section class="card" id="performance">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Subject Performance</h2>
+                            <p>Your current semester performance</p>
+                        </div>
+
+                        <select id="semesterSelect">
+                            <option value="current">Current Semester</option>
+                            <option value="previous">Previous Semester</option>
+                        </select>
+                    </div>
+
+                    <div class="subject-list">
+
+                        <div class="subject">
+                            <div class="subject-info">
+                                <div class="subject-icon">💻</div>
+                                <div>
+                                    <h3>Web Technology</h3>
+                                    <span>CS401</span>
+                                </div>
+                            </div>
+
+                            <div class="progress-section">
+                                <div class="progress-label">
+                                    <span>92%</span>
+                                    <strong>A+</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress blue-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="subject">
+                            <div class="subject-info">
+                                <div class="subject-icon">🖥️</div>
+                                <div>
+                                    <h3>Operating Systems</h3>
+                                    <span>CS402</span>
+                                </div>
+                            </div>
+
+                            <div class="progress-section">
+                                <div class="progress-label">
+                                    <span>86%</span>
+                                    <strong>A</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress green-progress" style="width: 86%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="subject">
+                            <div class="subject-info">
+                                <div class="subject-icon">🗄️</div>
+                                <div>
+                                    <h3>Database Management</h3>
+                                    <span>CS403</span>
+                                </div>
+                            </div>
+
+                            <div class="progress-section">
+                                <div class="progress-label">
+                                    <span>81%</span>
+                                    <strong>A</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress orange-progress" style="width: 81%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="subject">
+                            <div class="subject-info">
+                                <div class="subject-icon">🧮</div>
+                                <div>
+                                    <h3>Computer Networks</h3>
+                                    <span>CS404</span>
+                                </div>
+                            </div>
+
+                            <div class="progress-section">
+                                <div class="progress-label">
+                                    <span>76%</span>
+                                    <strong>B+</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress purple-progress" style="width: 76%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- Attendance -->
+                <section class="card" id="attendance">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Attendance Overview</h2>
+                            <p>Current semester attendance</p>
+                        </div>
+                    </div>
+
+                    <div class="attendance-circle">
+                        <div class="circle-inner">
+                            <strong>87%</strong>
+                            <span>Overall</span>
+                        </div>
+                    </div>
+
+                    <div class="attendance-details">
+
+                        <div>
+                            <span class="attendance-dot good"></span>
+                            <p>Present</p>
+                            <strong>87%</strong>
+                        </div>
+
+                        <div>
+                            <span class="attendance-dot warning"></span>
+                            <p>Absent</p>
+                            <strong>13%</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="attendance-message">
+                        <strong>Good attendance!</strong>
+                        <p>Keep maintaining your attendance above 75%.</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- Bottom Grid -->
+            <div class="bottom-grid">
+
+                <!-- Schedule -->
+                <section class="card" id="schedule">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Today's Schedule</h2>
+                            <p>Friday, August 14, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="schedule-list">
+
+                        <div class="schedule-item">
+                            <div class="time">
+                                <strong>09:00</strong>
+                                <span>AM</span>
+                            </div>
+
+                            <div class="schedule-line"></div>
+
+                            <div class="class-details">
+                                <h3>Web Technology</h3>
+                                <p>Room 204 • Dr. Priya</p>
+                            </div>
+
+                            <span class="class-tag blue-tag">Lecture</span>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <div class="time">
+                                <strong>11:00</strong>
+                                <span>AM</span>
+                            </div>
+
+                            <div class="schedule-line"></div>
+
+                            <div class="class-details">
+                                <h3>Operating Systems</h3>
+                                <p>Room 301 • Prof. Kumar</p>
+                            </div>
+
+                            <span class="class-tag green-tag">Lecture</span>
+                        </div>
+
+
+                        <div class="schedule-item">
+                            <div class="time">
+                                <strong>02:00</strong>
+                                <span>PM</span>
+                            </div>
+
+                            <div class="schedule-line"></div>
+
+                            <div class="class-details">
+                                <h3>Database Lab</h3>
+                                <p>Lab 2 • Prof. Anitha</p>
+                            </div>
+
+                            <span class="class-tag orange-tag">Lab</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Recent Activity -->
+                <section class="card">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Recent Activity</h2>
+                            <p>Your latest academic updates</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-list">
+
+                        <div class="activity">
+                            <div class="activity-icon blue">✓</div>
+                            <div>
+                                <h3>Web Technology Assignment</h3>
+                                <p>Assignment submitted successfully</p>
+                                <span>2 hours ago</span>
+                            </div>
+                        </div>
+
+
+                        <div class="activity">
+                            <div class="activity-icon green">★</div>
+                            <div>
+                                <h3>Operating Systems Quiz</h3>
+                                <p>You scored 18/20</p>
+                                <span>Yesterday</span>
+                            </div>
+                        </div>
+
+
+                        <div class="activity">
+                            <div class="activity-icon orange">📢</div>
+                            <div>
+                                <h3>New Announcement</h3>
+                                <p>Internal assessment schedule published</p>
+                                <span>2 days ago</span>
+                            </div>
+                        </div>
+
+
+                        <div class="activity">
+                            <div class="activity-icon purple">📄</div>
+                            <div>
+                                <h3>Database Assignment</h3>
+                                <p>Marks updated: 19/20</p>
+                                <span>3 days ago</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 EduTrack • Student Academic Performance Dashboard</p>
+            <span>Frontend Web Technology Project</span>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
